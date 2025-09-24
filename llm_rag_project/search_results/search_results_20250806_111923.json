@@ -1,0 +1,113 @@
+{
+  "query": "streamlit",
+  "embedding_type": "gemini",
+  "timestamp": "2025-08-06T11:19:23.496283",
+  "total_results": 5,
+  "results": [
+    {
+      "score": 1.783813714981079,
+      "page": 5,
+      "chunk_id": 6,
+      "chunk_size": 8,
+      "has_technical_content": false,
+      "content": "3.코인용어정리",
+      "metadata": {
+        "source": "documents\\기술적차트분석이론및방법.pdf",
+        "page": 5,
+        "total_pages": 140,
+        "content_type": "technical_analysis",
+        "language": "ko",
+        "processing_time": "2025-08-06T10:22:05.309685",
+        "chunk_id": 6,
+        "chunk_size": 8,
+        "chunk_processing_time": "2025-08-06T10:22:11.458663",
+        "embedding_type": "gemini",
+        "has_technical_content": false
+      }
+    },
+    {
+      "score": 1.8315544128417969,
+      "page": 32,
+      "chunk_id": 43,
+      "chunk_size": 687,
+      "has_technical_content": true,
+      "content": "볼린저밴드의성질을이해하기위해서는먼저주가변동성의특성을이해하는것이좋다.◆시변성1.우선주가의변동성은시간에대해일정하지않고시간에대해변화한다. 이를시변성이라한다.2.주가와변동성은역의관계에있다고얘기한다. 이는주가가오르면변동성이작아지고주가가내리면변동성이커진다는뜻이다.3.항상그런것은아니지만보통주가가오를때는천천히오르며내릴땐급하게내린다. 그래서매수포지션을롱포지션, 매도포지션을숏포지션이라고한다.4.주가가오르는구간에서는천천히오르므로변동성이작고, 주가가내리는구간에서는급격히내리므로변동성이크다.◆운집성1.운집은모여있는것을뜻한다. 이는변동성이한번커지면바로기존의변동성으로돌아가는것이아니라한동안커진상태를유지하는것을말한다.2.즉, 잠잠하던주가가위로급격히치솟기시작하면바로다시잠잠해지기보단한동안치솟는것을말한다. 하방도마찬가지다.◆평균회귀성1.평균회귀성은변동성이한번커진다고영원히커지거나커진상태를계속유지하는것이아니라평균적인변동성으로돌아오는것을말한다.2.즉, 주가는변동을크게하다가결국언젠가는다시잠잠해진다는것이다.❖시변성,운집성, 평균회귀성을볼린저밴드에접목하면다음과같다.◆볼린저밴드의수축,확장1.시변성, 변동성이변함을의미하므로볼린저밴드의두께는변한다.또한운집성에의해변동성도관성을가지고움직인다.2.회귀성에의하여결국에는변동성의장기평균으로돌아오게되어있다.3.이를종합하면볼린저밴드는수축과확장을반복하며한번수축하기시작하면지속적으로수축, 다시확장하기시작하면지속적으로확장된다.4.다만,",
+      "metadata": {
+        "source": "documents\\기술적차트분석이론및방법.pdf",
+        "page": 32,
+        "total_pages": 140,
+        "content_type": "technical_analysis",
+        "language": "ko",
+        "processing_time": "2025-08-06T10:22:06.682404",
+        "chunk_id": 43,
+        "chunk_size": 687,
+        "chunk_processing_time": "2025-08-06T10:22:11.517597",
+        "embedding_type": "gemini",
+        "has_technical_content": true
+      }
+    },
+    {
+      "score": 1.8396859169006348,
+      "page": 100,
+      "chunk_id": 133,
+      "chunk_size": 39,
+      "has_technical_content": false,
+      "content": "선행스팬, 일목구름\n정배열과역배열정배열과역배열구름대꼬임2-1. 지표론8",
+      "metadata": {
+        "source": "documents\\기술적차트분석이론및방법.pdf",
+        "page": 100,
+        "total_pages": 140,
+        "content_type": "technical_analysis",
+        "language": "ko",
+        "processing_time": "2025-08-06T10:22:09.497046",
+        "chunk_id": 133,
+        "chunk_size": 39,
+        "chunk_processing_time": "2025-08-06T10:22:11.588242",
+        "embedding_type": "gemini",
+        "has_technical_content": false
+      }
+    },
+    {
+      "score": 1.8462576866149902,
+      "page": 59,
+      "chunk_id": 82,
+      "chunk_size": 237,
+      "has_technical_content": true,
+      "content": "1.엘리어트파동이론1-2. 기본개념4\n◆파동의프랙탈구조1.그림처럼이러한프랙탈구조는무한반복된다. 이것은작용과반작용에의한5파와3파가거시적인관전에서도동일하게작용되고이를미시적인관점으로쪼개도동일하게적용되는것을의미한다.2.전달하는직관은시장은작용과반작용이존재하며큰파동안에무수히많은작은파동들이반복되며동일한시장생리와메커니즘에의해작동한다는것이다. 3.매매에있어서는큰파동을타되작은파동의눌림에서매수하라는것과일맥상통하는내용이다.\n가장큰파동가장큰파동",
+      "metadata": {
+        "source": "documents\\기술적차트분석이론및방법.pdf",
+        "page": 59,
+        "total_pages": 140,
+        "content_type": "technical_analysis",
+        "language": "ko",
+        "processing_time": "2025-08-06T10:22:07.860633",
+        "chunk_id": 82,
+        "chunk_size": 237,
+        "chunk_processing_time": "2025-08-06T10:22:11.529050",
+        "embedding_type": "gemini",
+        "has_technical_content": true
+      }
+    },
+    {
+      "score": 1.8600740432739258,
+      "page": 137,
+      "chunk_id": 188,
+      "chunk_size": 774,
+      "has_technical_content": false,
+      "content": "◆유틸리티토큰1.스팀(steem) : 블록체인기반의SNS 커뮤니티서비스를위한코인이다. 위임지분증명(DPoS) 방식을사용한다.2.오미세고(OmiseGo) : 가게를잇는쇼핑포인트코인이다. 플라즈마기술을적용하여빠른처리속도를구현했다.3.시아코인(Siacoin) : 분산형클라우드기반의스토리지코인이다.4.골렘(Golem) : 사용하지않는컴퓨터자원을다른사람이사용할수있도록빌려줌으로써, 탈중앙분산형슈퍼컴퓨터(supercomputer)를구현하기위한코인이다.5.디피니티(Dfinity) : 전세계컴퓨터를블록체인기반의네트워크로연결하여거대한슈퍼컴퓨터를만들고운영하기위한암호화폐이다. 창시자는도미닉윌리엄스(Dominic Williams)이다.6.파퓰러스(Populous) : 블록체인기반의송장거래용코인이다.7.파워렛저(PowerLedger) : 블록체인기반의에너지산업을위한코인이다.8.이머코인(Emercoin) : 블록체인기반의대학졸업장발급코인이다.9.디지바이트(DigiByte) : 게임관련코인으로시작했으나디도스(DDoS) 공격으로중단된코인이다.10.시빅(Civic) : 블록체인기반의개인신원확인시스템을위한코인이다.11.기프토(Gifto) : 블록체인기반의가상선물전달을위한암호화폐이다.12.어거(Augur) : 블록체인기반의예측시장베팅(betting) 플랫폼코인이다.13.왁스(Wax) : 블록체인기반게임아이템거래용코인이다. 창시자는윌리엄퀴글리(William Quigley) 오피스킨(OPSkins) 대표이사이다.14.체인링크(Chainlink) : 블록체인의스마트계약을블록체인외부의데이터, 결제, API",
+      "metadata": {
+        "source": "documents\\기술적차트분석이론및방법.pdf",
+        "page": 137,
+        "total_pages": 140,
+        "content_type": "technical_analysis",
+        "language": "ko",
+        "processing_time": "2025-08-06T10:22:11.289164",
+        "chunk_id": 188,
+        "chunk_size": 774,
+        "chunk_processing_time": "2025-08-06T10:22:11.649118",
+        "embedding_type": "gemini",
+        "has_technical_content": false
+      }
+    }
+  ]
+}
